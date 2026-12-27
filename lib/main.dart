@@ -5,7 +5,6 @@ import 'core/theme/app_theme.dart';
 import 'l10n/app_localizations.dart';
 import 'view_models/settings_cubit.dart';
 import 'views/splash/splash_screen.dart';
-
 Future<void> main() async {
   WidgetsFlutterBinding.ensureInitialized();
   final prefs = await SharedPreferences.getInstance();
@@ -16,7 +15,6 @@ Future<void> main() async {
     ),
   );
 }
-
 class NewsApp extends StatelessWidget {
   const NewsApp({super.key});
 
