@@ -108,4 +108,53 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get searchHint => 'Search news...';
+
+  @override
+  String get liveUpdates => 'Live Updates';
+
+  @override
+  String get storiesToday => '142 stories today';
+
+  @override
+  String get topics => '7 topics';
+
+  @override
+  String stories(int count) {
+    return '$count stories';
+  }
+
+  @override
+  String get scienceExtra => 'Space, climate & physics';
+
+  @override
+  String get globalEditorial => 'Global Editorial';
+
+  @override
+  String get preferences => 'Preferences';
+
+  @override
+  String get themeMode => 'Theme Mode';
+
+  @override
+  String minutesAgo(int count) {
+    return '${count}m ago';
+  }
+
+  @override
+  String hoursAgo(int count) {
+    return '${count}h ago';
+  }
+
+  @override
+  String daysAgo(int count) {
+    return '${count}d ago';
+  }
+
+  @override
+  String get linkCopied => 'Link copied';
+
+  @override
+  String byAuthor(String name) {
+    return 'By $name';
+  }
 }

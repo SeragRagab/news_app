@@ -107,4 +107,53 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get searchHint => 'ابحث في الأخبار...';
+
+  @override
+  String get liveUpdates => 'تحديث مباشر';
+
+  @override
+  String get storiesToday => '142 خبر اليوم';
+
+  @override
+  String get topics => '7 أقسام';
+
+  @override
+  String stories(int count) {
+    return '$count خبر';
+  }
+
+  @override
+  String get scienceExtra => 'الفضاء والمناخ والفيزياء';
+
+  @override
+  String get globalEditorial => 'تحرير عالمي';
+
+  @override
+  String get preferences => 'التفضيلات';
+
+  @override
+  String get themeMode => 'المظهر';
+
+  @override
+  String minutesAgo(int count) {
+    return 'منذ $count د';
+  }
+
+  @override
+  String hoursAgo(int count) {
+    return 'منذ $count س';
+  }
+
+  @override
+  String daysAgo(int count) {
+    return 'منذ $count يوم';
+  }
+
+  @override
+  String get linkCopied => 'تم نسخ الرابط';
+
+  @override
+  String byAuthor(String name) {
+    return 'بقلم $name';
+  }
 }

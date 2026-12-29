@@ -295,6 +295,84 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Search news...'**
   String get searchHint;
+
+  /// No description provided for @liveUpdates.
+  ///
+  /// In en, this message translates to:
+  /// **'Live Updates'**
+  String get liveUpdates;
+
+  /// No description provided for @storiesToday.
+  ///
+  /// In en, this message translates to:
+  /// **'142 stories today'**
+  String get storiesToday;
+
+  /// No description provided for @topics.
+  ///
+  /// In en, this message translates to:
+  /// **'7 topics'**
+  String get topics;
+
+  /// No description provided for @stories.
+  ///
+  /// In en, this message translates to:
+  /// **'{count} stories'**
+  String stories(int count);
+
+  /// No description provided for @scienceExtra.
+  ///
+  /// In en, this message translates to:
+  /// **'Space, climate & physics'**
+  String get scienceExtra;
+
+  /// No description provided for @globalEditorial.
+  ///
+  /// In en, this message translates to:
+  /// **'Global Editorial'**
+  String get globalEditorial;
+
+  /// No description provided for @preferences.
+  ///
+  /// In en, this message translates to:
+  /// **'Preferences'**
+  String get preferences;
+
+  /// No description provided for @themeMode.
+  ///
+  /// In en, this message translates to:
+  /// **'Theme Mode'**
+  String get themeMode;
+
+  /// No description provided for @minutesAgo.
+  ///
+  /// In en, this message translates to:
+  /// **'{count}m ago'**
+  String minutesAgo(int count);
+
+  /// No description provided for @hoursAgo.
+  ///
+  /// In en, this message translates to:
+  /// **'{count}h ago'**
+  String hoursAgo(int count);
+
+  /// No description provided for @daysAgo.
+  ///
+  /// In en, this message translates to:
+  /// **'{count}d ago'**
+  String daysAgo(int count);
+
+  /// No description provided for @linkCopied.
+  ///
+  /// In en, this message translates to:
+  /// **'Link copied'**
+  String get linkCopied;
+
+  /// No description provided for @byAuthor.
+  ///
+  /// In en, this message translates to:
+  /// **'By {name}'**
+  String byAuthor(String name);
 }
 
 class _AppLocalizationsDelegate

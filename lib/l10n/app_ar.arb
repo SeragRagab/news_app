@@ -31,5 +31,18 @@
   "readFull": "اقرأ المقال كاملًا",
   "cannotOpen": "تعذر فتح المقال",
   "loadMore": "عرض المزيد",
-  "searchHint": "ابحث في الأخبار..."
+  "searchHint": "ابحث في الأخبار...",
+  "liveUpdates": "تحديث مباشر",
+  "storiesToday": "142 خبر اليوم",
+  "topics": "7 أقسام",
+  "stories": "{count} خبر",
+  "scienceExtra": "الفضاء والمناخ والفيزياء",
+  "globalEditorial": "تحرير عالمي",
+  "preferences": "التفضيلات",
+  "themeMode": "المظهر",
+  "minutesAgo": "منذ {count} د",
+  "hoursAgo": "منذ {count} س",
+  "daysAgo": "منذ {count} يوم",
+  "linkCopied": "تم نسخ الرابط",
+  "byAuthor": "بقلم {name}"
 }

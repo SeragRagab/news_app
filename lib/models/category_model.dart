@@ -24,7 +24,7 @@ class CategoryModel {
       id: 'sports',
       title: 'Sports',
       subtitle: 'Matches & scores',
-      imagePath: 'assets/images/sports.jpg',
+      imagePath: "assets/images/sports.png",
     ),
     CategoryModel(
       id: 'technology',
